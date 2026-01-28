@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/> 
+    <title>Doc</title>
+    <style>
+        form{
+            display: flex;
+        }
+        input{
+            flex: 1;
+            font-size: 24px;
+        }
+        button{
+            font-size: 24px;
+            background: #861d7e;
+            border-radius: 15px;
+        }
+        .msg{
+            padding: 5px;
+            font-size: 24px;
+            background: rgb(180, 43, 112);
+            box-shadow: 2px 2px 2px pink;
+            margin: 10px;
+            border-radius: 6px;
+        }
+        
+    </style>
+    
+</head>
+<body>
+     <form action="/send" method="post">
+    <input type="text" name="msg">
+    <button>отправить</button>
+   </form>
+   <div class="msgs">
+        <div class="msg">
+            {% for m in msgs %}
+            <br>
+               <div class="msg"> {{m[0]}}</div>
+            {% endfor %}
+            </div>
+   </div>
+
+  
+</body>
+</html>
